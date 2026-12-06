@@ -1,3 +1,10 @@
+<?php
+session_start();
+if (empty($_SESSION['is_admin'])) {
+  header("Location: index.php");
+  exit;
+}
+?>
 <!DOCTYPE html>
 <?php 
 $con=mysqli_connect("localhost","root","","fms");
